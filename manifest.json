@@ -1,0 +1,23 @@
+{
+    "name":"RVS Provision Details App",
+    "short_name":"Provisions",
+    "start_url":"https",
+    "background_color" : "#FFEFD5",
+    "theme_color": "#DB7093",
+    "display" : "standalone",
+    "icons" : [
+    {
+        "src":"/image/logo.png",
+        "sizes":"192x192",
+        "type":"image/png",
+        "purpose":"any maskable"
+    },
+    {
+        "src":"/image/logo.png",
+        "sizes":"512x512",
+        "type":"image/png",
+        "purpose":"any maskable"
+    }
+],
+"prefer_related_applications": true
+}

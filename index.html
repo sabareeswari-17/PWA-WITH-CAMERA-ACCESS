@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#DB7093">
+    <title>Camera and pwa</title>
+    <link rel="stylesheet" href="source/style.css">
+    <link rel="manifest" href="source/manifest.json">
+    <link rel="apple-touch-icon" href="/image/logo.png">
+</head>
+<body>
+    <div class = "main">
+    <div class="first">
+    <h2>Apartment provision</h2>  
+    <p>update your provision details here</p>
+    
+    <div class="second">
+  <div class="third">
+      <button class="butt-camera" onclick="openCamera()">Take photo</button>
+      <button class="butt-camera" onclick="openCamera()">Take photo</button>
+      </div>
+  <div id="captureBox">
+      <video id="video" width="150" height="150" autoplay></video>
+      <button onclick="take_snapshot()">click</button>
+      <canvas id="canvas" width="100" height="100"></canvas>
+</div>
+  </div>
+  </div>
+  </div>
+    <script src="source/pwa.js"></script>
+</body>
+</html>

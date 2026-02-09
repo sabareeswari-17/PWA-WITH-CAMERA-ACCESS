@@ -1,0 +1,45 @@
+body{
+    background-color:#2d2c2c;
+    font-family:'Times New Roman', Times, serif
+}
+
+h1,h2{
+    font-weight: 400;
+}
+#captureBox {
+    display: none;
+}
+.butt-camera{
+    background: rgb(124, 71, 88);
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin:10px 20px 10px 10px;
+    color:#ffffff;
+    font-size: 20px;
+    height:150px;
+    width: 150px;
+}
+.main{
+    display: flex;
+}
+.first{
+    border-radius: 10px;
+    background-color:#f3f3f3;
+    margin: 20px;
+    width:100%;
+    float: center;
+    padding:20px;
+}
+.second {
+    display:flex;
+    margin: 10px;
+}
+.third{
+    display:flex;
+    flex-flow: row;
+}
+#canvas{
+    display:none;
+}
+
